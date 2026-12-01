@@ -1,0 +1,7 @@
+ID,Date,Department,Location,Urgency,Complaint,Status,Linked_ID,Root_Cause,Preventive_Action
+GRV-101,2026-11-25,Water Supply,Sector 4,High,No water supply in Sector 4 for the last 3 days due to broken main pipeline.,Open,None,Aging / Damaged Pipeline Infrastructure,Schedule preventive pipeline replacement & pressure audit in affected ward.
+GRV-102,2026-11-26,Electricity,MP Nagar,Medium,Frequent voltage fluctuations and power cuts every evening in MP Nagar.,Open,None,Local Transformer Overload,Upgrade transformer capacity or redistribute peak load across feeders.
+GRV-103,2026-11-27,Roads & Transport,Arera Colony,High,Deep potholes on main road causing traffic jams and accidents.,Open,None,Substandard Road Patchwork & Drainage,Audit contractor material quality and clear roadside storm drains.
+GRV-104,2026-11-28,Sanitation & Waste,Kolar Road,Medium,Garbage truck has not visited Kolar Road block C for a week and foul smell is spreading.,Open,None,Collection Vehicle Route Scheduling Failure,Enable GPS route tracking and assign backup garbage collection vehicle.
+GRV-105,2026-11-29,Water Supply,Sector 4,High,Dirty and muddy water coming from taps in Sector 4 after pipeline leak.,Repeat Prevented,GRV-101,Aging / Damaged Pipeline Infrastructure,Schedule preventive pipeline replacement & pressure audit in affected ward.
+GRV-106,2026-11-30,Public Health,Indrapuri,High,Heavy mosquito breeding due to stagnant drain water causing dengue risk.,Open,None,Lack of Regular Fogging & Stagnant Water,Initiate ward-wide anti-larval spraying and drain clearance.
